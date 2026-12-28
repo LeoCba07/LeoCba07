@@ -23,14 +23,14 @@ Cabin rental website for a 30-year-old family business in Argentina. Its contact
 <br clear="all"/>
 <br/>
 
-<a href="https://www.jidou-navi.app"><img align="right" src="assets/jidou-navi-deck.png" width="420" /></a>
+<a href="https://jidou-navi.vercel.app"><img align="right" src="assets/jidou-navi-deck.png" width="420" /></a>
 
-### [Jidou Navi](https://www.jidou-navi.app)
+### [Jidou Navi](https://jidou-navi.vercel.app)
 
 A crowdsourced mobile app for discovering Japan's unique vending machines, with an interactive map and gamified check-ins. Lead developer since early 2026: built most of the app, with early help from a development partner. Now LIVE on Google Play Store (iOS TBD).
 
 **Stack:** React Native, Expo, TypeScript, Supabase (PostgreSQL/PostGIS), Mapbox  
-**Live:** [Google Play](https://play.google.com/store/apps/details?id=com.jidounavi.app) · iOS waitlist at [jidou-navi.app](https://www.jidou-navi.app)
+**Live:** [Google Play](https://play.google.com/store/apps/details?id=com.jidounavi.app) · [jidou-navi.vercel.app](https://jidou-navi.vercel.app)
 
 <br clear="all"/>
 <br/>
