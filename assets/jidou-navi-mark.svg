@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="36" viewBox="0 0 40 36">
+  <defs><clipPath id="tile"><rect width="32" height="32" rx="7"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect width="32" height="32" fill="#ffd344"/>
+    <image width="32" height="32" href="data:image/webp;base64,UklGRlwBAABXRUJQVlA4TFABAAAv38A3AFegJrLVyL8L6lsKPQooIWeViQ1DbaPc+9ScgfN1yhDBi6ABGySKIklqXucgZ3CHADzzRcL8x/z3LUJugFb93QQ7kEp/jrDyuuA2tm1VQQtwSbWBN78CXgHY1xAnJPotkBIxxGSU+Xl230cPMhH9Z+S2jSPpvl0z216w+mOlSxLsuKKMpLQ4hOMZLI+8uCW0cV3XYYxdRK3AOZ+6rotPUg3+fBGMXAs6THDAOb/mD2oUThJKJOGNtNkG7GLB40mwlbAXvW6owXT4XQ/5vhDzlEqlw0lwuxKsl0qlWPT7mvub5zFPhiRoSeG9sgFDV20xgTGWTzB8jw14pO7hi+3p0OY8qPsPBtfYek5CKzf/H6/BBAhT0s2fhi54mHIL+VsJHqbcUv604GHK7eVvGDxMud38dcHDlFvPXwoe9vTbFpzBlBtbHG15yOSvlSs="/>
+  </g>
+  <rect x=".5" y=".5" width="31" height="31" rx="6.5" fill="none" stroke="#8493a6" stroke-opacity=".4"/>
+</svg>
